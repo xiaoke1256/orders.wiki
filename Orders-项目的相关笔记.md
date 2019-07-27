@@ -13,3 +13,7 @@ Docker笔记
 ```
 sudo docker run -d -v /registry:/var/lib/registry -p 5000:5000 --restart=always --name registry registry:2
 ```
+3. 以Docker容器方式运行一个war包（以product.war为例）：
+```
+sudo docker run -d -p 8084:8080 192.168.xx.100:5000/orders/product -e -Dserver.port=8084 --add-host=db1.orders.com=192.168.xx.1
+```
