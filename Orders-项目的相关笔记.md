@@ -1,6 +1,7 @@
 Docker笔记
 ===
 1. 修改docker配置：
+
 在/etc/docker/目录下创建文件daemon.json，内容如下：
 ```
 {
