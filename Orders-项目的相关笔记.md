@@ -9,11 +9,15 @@ Docker笔记
   "insecure-registries": ["192.168.66.100:5000"]
 }
 ```
-2. 开始即启动的命令：
+2. docker仓库，开始即启动的命令：
 ```
 sudo docker run -d -v /registry:/var/lib/registry -p 5000:5000 --restart=always --name registry registry:2
 ```
-3. 以Docker容器方式运行一个war包（以product.war为例）：
+3. 从Dockerfile文件构建镜像:
+```
+sudo docker build -t 192.168.xx.100:5000/orders/product:1.1.2 -t 192.168.xx.100:5000/orders/product:last . 
+```
+4. 以Docker容器方式运行一个war包（以product.war为例）：
 ```
 sudo docker run --env -Dserver.port=8084 --add-host=db1.orders.com:192.168.xx.1 -d -p 8084:8080 192.168.xx.100:5000/orders/product:1.1.2 
 ```
