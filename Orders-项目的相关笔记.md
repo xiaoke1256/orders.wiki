@@ -19,5 +19,7 @@ sudo docker build -t 192.168.xx.100:5000/orders/product:1.1.2 -t 192.168.xx.100:
 ```
 4. 以Docker容器方式运行一个war包（以product.war为例）：
 ```
-sudo docker run --env -Dserver.port=8084 --add-host=db1.orders.com:192.168.xx.1 -d -p 8084:8080 192.168.xx.100:5000/orders/product:1.1.2 
+sudo docker run --env EXT_JAVA_OPTS="-Dserver.port=8084" --add-host=db1.orders.com:192.168.xx.1 -d /
+ -p 8084:8080 /
+ 192.168.xx.100:5000/orders/product:1.1.2 
 ```
