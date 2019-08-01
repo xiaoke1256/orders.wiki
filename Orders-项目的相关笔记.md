@@ -16,7 +16,7 @@ sudo docker run -d -v /registry:/var/lib/registry -p 5000:5000 --restart=always 
 3. 从Dockerfile文件构建镜像:
 ```
 sudo docker build -t 192.168.xx.100:5000/orders/product:1.1.2 / 
-  -t 192.168.xx.100:5000/orders/product:last . 
+  -t 192.168.xx.100:5000/orders/product:latest . 
 ```
 4. 以Docker容器方式运行一个war包（以product.war为例）：
 ```
