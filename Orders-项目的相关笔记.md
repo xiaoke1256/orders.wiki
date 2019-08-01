@@ -11,7 +11,8 @@ Docker笔记
 ```
 2. docker仓库，开始即启动的命令：
 ```
-sudo docker run -d -v /registry:/var/lib/registry -p 5000:5000 --restart=always --name registry registry:2
+sudo docker run -d -v /registry:/var/lib/registry -p 5000:5000 --restart=always /
+ --name registry registry:2
 ```
 3. 从Dockerfile文件构建镜像:
 ```
