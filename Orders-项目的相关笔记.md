@@ -16,6 +16,9 @@ sudo docker run -d -v /registry:/var/lib/registry -p 5000:5000 --restart=always 
 ```
 3. 从Dockerfile文件构建镜像:
 ```
+sudo docker build -t 192.168.xx.100:5000/orders/base_web:1.0.0 / 
+  -t 192.168.xx.100:5000/orders/base_web:latest . 
+
 sudo docker build -t 192.168.xx.100:5000/orders/product:1.1.2 / 
   -t 192.168.xx.100:5000/orders/product:latest . 
 ```
