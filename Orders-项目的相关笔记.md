@@ -27,5 +27,5 @@ sudo docker build -t repo.orders.com:5000/orders/product:1.1.2 /
 sudo docker run --env EXT_JAVA_OPTS="-Dserver.port=8084" /
  --add-host=db1.orders.com:192.168.xx.1 -d /
  -p 8084:8080 /
- 192.168.xx.100:5000/orders/product:1.1.2 
+ repo.orders.com:5000/orders/product:1.1.2 
 ```
