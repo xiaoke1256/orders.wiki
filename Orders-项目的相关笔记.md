@@ -21,6 +21,9 @@ sudo docker build -t repo.orders.com:5000/orders/base_web:1.0.0 /
 
 sudo docker build -t repo.orders.com:5000/orders/product:1.1.2 / 
   -t repo.orders.com:5000/orders/product:latest . 
+
+sudo docker build -t repo.orders.com:5000/3rdPay/3rdpay:1.1.3 /
+  -t repo.orders.com:5000/3rdPay/3rdpay:latest . 
 ```
 4. 以Docker容器方式运行一个war包（以product.war为例）：
 ```
