@@ -35,5 +35,6 @@ sudo docker run --env EXT_JAVA_OPTS="-Dserver.port=8084" /
  --add-host zk1:192.168.xx.100 /
  --add-host peer1:192.168.xx.121 /
  --add-host peer2:192.168.xx.122 /
+ --restart=always /
  repo.orders.com:5000/orders/product
 ```
