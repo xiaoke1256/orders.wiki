@@ -58,4 +58,14 @@ sudo docker run --env EXT_JAVA_OPTS="-Dserver.port=8081" /
  --add-host peer2:192.168.xx.122 /
  --restart=always repo.orders.com:5000/orders/orders
 
+sudo docker run --env EXT_JAVA_OPTS="-Dserver.port=8080" /
+ -d -p 8080:8080 /
+ --add-host db1.orders.com:192.168.xx.1 /
+ --add-host redis:192.168.xx.100 /
+ --add-host p.es:192.168.xx.100 /
+ --add-host zk1:192.168.xx.100 /
+ --add-host peer1:192.168.xx.121 /
+ --add-host peer2:192.168.66.122 /
+ --restart=always repo.orders.com:5000/orders/product-search
+
 ```
