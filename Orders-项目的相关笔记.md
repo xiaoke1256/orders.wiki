@@ -89,3 +89,9 @@ sudo docker run --env EXT_JAVA_OPTS="-Dspring.profiles.active=peer2" /
  --restart=always repo.orders.com:5000/orders/discovery
 
 ```
+
+docker swarm 笔记
+===
+```
+docker swarm init --advertise-addr 10.159.62.231
+```
