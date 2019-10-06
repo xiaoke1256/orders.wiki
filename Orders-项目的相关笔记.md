@@ -92,7 +92,7 @@ sudo docker run --env EXT_JAVA_OPTS="-Dspring.profiles.active=peer2" /
 
 docker swarm 笔记
 ===
-1. 创建一个swarm集群：
+1. 创建一个swarm集群（其中192.168.xx.122是管理节点）：
 ```
-docker swarm init --advertise-addr 10.159.62.231
+docker swarm init --advertise-addr 192.168.xx.122
 ```
