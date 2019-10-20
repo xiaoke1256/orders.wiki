@@ -97,7 +97,17 @@ docker swarm 笔记
 docker swarm init --advertise-addr 192.168.xx.121
 ```
 
-2. 离开一个swarm集群
+2. 获取 token 命令
+```
+docker swarm join-token worker
+```
+
+3. 创建 overlay 网络
+```
+docker network create -d overlay my-overlay
+```
+
+4. 离开一个swarm集群
 ```
 docker swarm leave
 ```
