@@ -96,3 +96,8 @@ docker swarm 笔记
 ```
 docker swarm init --advertise-addr 192.168.xx.121
 ```
+
+2. 离开一个swarm集群
+```
+docker swarm init --advertise-addr 192.168.xx.121
+```
