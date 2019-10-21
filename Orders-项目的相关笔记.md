@@ -96,6 +96,11 @@ docker swarm 笔记
 ```
 docker swarm init --advertise-addr 192.168.xx.121
 ```
+2. 加入集群命令（其中192.168.xx.121是管理节点）：
+```
+#必须在node节点上执行
+docker swarm join --token SWMKM..... 192.168.xx.121:2377
+```
 
 2. 获取 token 命令
 ```
