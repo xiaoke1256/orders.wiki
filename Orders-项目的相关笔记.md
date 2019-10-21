@@ -107,7 +107,14 @@ docker swarm join-token worker
 docker network create -d overlay my-overlay
 ```
 
-4. 离开一个swarm集群
+4. 删除一个swarm集群
 ```
+#排空节点上的集群容器
+docker node update --availability drain g36lvv23ypjd8v7ovlst2n3yt
+#主动离开集群，让节点处于down状态
 docker swarm leave
+#删除指定节点 （管理节点上操作）
+docker node rm g36lvv23ypjd8v7ovlst2n3yt
+#管理节点，解散集群
+docker swarm leave --force
 ```
