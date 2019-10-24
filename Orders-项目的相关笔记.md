@@ -102,17 +102,17 @@ docker swarm init --advertise-addr 192.168.xx.121
 docker swarm join --token SWMKM..... 192.168.xx.121:2377
 ```
 
-2. 获取 token 命令
+3. 获取 token 命令
 ```
 docker swarm join-token worker
 ```
 
-3. 创建 overlay 网络
+4. 创建 overlay 网络
 ```
 docker network create -d overlay my-overlay
 ```
 
-4. 删除一个swarm集群
+5. 删除一个swarm集群
 ```
 #排空节点上的集群容器
 docker node update --availability drain g36lvv23ypjd8v7ovlst2n3yt
