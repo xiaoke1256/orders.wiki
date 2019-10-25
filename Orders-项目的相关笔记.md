@@ -123,3 +123,5 @@ docker node rm g36lvv23ypjd8v7ovlst2n3yt
 #管理节点，解散集群
 docker swarm leave --force
 ```
+docker compose 笔记
+===
