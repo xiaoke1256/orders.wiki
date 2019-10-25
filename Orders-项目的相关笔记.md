@@ -125,3 +125,8 @@ docker swarm leave --force
 ```
 docker compose 笔记
 ===
+1. 安装docker compose:
+```
+#先安装pip
+curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+```
