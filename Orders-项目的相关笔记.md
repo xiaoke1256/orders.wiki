@@ -129,4 +129,8 @@ docker compose 笔记
 ```
 #先安装pip
 curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+sudo python get-pip.py    # 运行安装脚本
+pip --version #验证pip安装情况
+sudo pip install -U docker-compose # 安装docker-compose
+sudo docker-compose version #验证安装情况
 ```
