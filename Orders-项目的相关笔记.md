@@ -25,6 +25,11 @@ sudo docker build -t repo.orders.com:5000/orders/product:1.1.2 /
 sudo docker build -t repo.orders.com:5000/3rdpay/3rdpay:1.1.3 /
   -t repo.orders.com:5000/3rdpay/3rdpay:latest . 
 ```
+4. 将镜像上传至docker库中:
+```
+sudo docker push repo.orders.com:5000/orders/base_web:latest
+```
+
 4. 以Docker容器方式运行一个war包：
 ```
 sudo docker run --env EXT_JAVA_OPTS="-Dserver.port=8084" /
