@@ -30,7 +30,7 @@ sudo docker build -t repo.orders.com:5000/3rdpay/3rdpay:1.1.3 /
 sudo docker push repo.orders.com:5000/orders/base_web:latest
 ```
 
-4. 以Docker容器方式运行一个war包：
+5. 以Docker容器方式运行一个war包：
 ```
 sudo docker run --env EXT_JAVA_OPTS="-Dserver.port=8084" /
  -d -p 8084:8080 /
