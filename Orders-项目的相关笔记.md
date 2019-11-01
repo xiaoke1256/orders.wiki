@@ -114,7 +114,7 @@ docker swarm join-token worker
 
 4. 创建 overlay 网络
 ```
-docker network create -d overlay my-overlay
+docker network create -d overlay --attachabl my-overlay
 ```
 
 5. 删除一个swarm集群
