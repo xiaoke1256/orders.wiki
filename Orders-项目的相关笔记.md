@@ -117,7 +117,17 @@ docker swarm join-token worker
 docker network create -d overlay --attachabl my-overlay
 ```
 
-5. 删除一个swarm集群
+5. 查询所有网络
+```
+docker network ls
+```
+
+6. 删除一个网络
+```
+docker network rm 61946e3f00aa
+```
+
+7. 删除一个swarm集群
 ```
 #排空节点上的集群容器
 docker node update --availability drain g36lvv23ypjd8v7ovlst2n3yt
@@ -128,6 +138,7 @@ docker node rm g36lvv23ypjd8v7ovlst2n3yt
 #管理节点，解散集群
 docker swarm leave --force
 ```
+
 docker compose 笔记
 ===
 1. 安装docker compose:
