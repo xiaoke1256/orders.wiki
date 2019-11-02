@@ -149,7 +149,10 @@ docker swarm leave --force
 
 ## libnetwork的Overlay网络方案
 
-1.先安装一个consul键值数据库
+1.先安装一个consul键值数据库,这里就直接用镜像来启动.
+```
+docker run -d  -p  8500:8500  -h  consul  --name   consul  progrium/consul  -server  -bootstrap
+```
 
 docker compose 笔记
 ===
