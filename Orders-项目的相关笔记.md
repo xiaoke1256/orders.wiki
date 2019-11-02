@@ -143,6 +143,7 @@ docker node rm g36lvv23ypjd8v7ovlst2n3yt
 #管理节点，解散集群
 docker swarm leave --force
 ```
+最终发现：只能在一个节点上创建网络，另一个节点无法发现此网络。
 
 docker compose 笔记
 ===
