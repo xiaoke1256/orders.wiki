@@ -95,7 +95,7 @@ sudo docker run --env EXT_JAVA_OPTS="-Dspring.profiles.active=peer2" /
 
 ```
 
-docker swarm 笔记
+docker 网络方案笔记
 ===
 1. 创建一个swarm集群（其中192.168.xx.121是管理节点）：
 ```
