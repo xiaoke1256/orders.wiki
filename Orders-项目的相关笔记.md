@@ -102,7 +102,7 @@ overlay 网络方案中又包括两种方案：swarm集群 和 libnetwork的Over
 
 ## swarm集群方案
 
-关闭IPv6，开启IPv4 Forward。
+首先需要关闭IPv6，开启IPv4 Forward。
 
 1. 创建一个swarm集群（其中192.168.xx.121是管理节点）：
 ```
