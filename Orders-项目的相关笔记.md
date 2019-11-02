@@ -149,7 +149,7 @@ docker swarm leave --force
 
 ## libnetwork的Overlay网络方案
 
-1.先安装一个键值数据库
+1.先安装一个consul键值数据库
 
 docker compose 笔记
 ===
