@@ -102,6 +102,8 @@ overlay 网络方案中又包括两种方案：swarm集群 和 libnetwork的Over
 
 ## swarm集群方案
 
+关闭IPv6，开启IPv4 Forward。
+
 1. 创建一个swarm集群（其中192.168.xx.121是管理节点）：
 ```
 docker swarm init --advertise-addr 192.168.xx.121
@@ -144,6 +146,10 @@ docker node rm g36lvv23ypjd8v7ovlst2n3yt
 docker swarm leave --force
 ```
 最终发现：只能在一个节点上创建网络，另一个节点无法发现此网络。
+
+## libnetwork的Overlay网络方案
+
+1.先安装一个键值数据库
 
 docker compose 笔记
 ===
