@@ -151,9 +151,10 @@ docker swarm leave --force
 
 1. 先安装一个consul键值数据库,这里就直接用镜像来启动.
 ```
-docker run -d  -p  8500:8500  -h  consul  --name   consul  progrium/consul  -server  -bootstrap
+docker run -d -p 8500:8500 --restart=always -h consul --name consul progrium/consul -server -bootstrap
 ```
-然后用浏览器地址栏输入“192.168.1.21:8500”验证安装结果。
+然后用浏览器地址栏输入“192.168.xx.121:8500”验证安装结果。
+
 
 docker compose 笔记
 ===
