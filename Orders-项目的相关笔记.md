@@ -153,7 +153,13 @@ docker swarm leave --force
 ```
 docker run -d -p 8500:8500 --restart=always -h consul --name consul progrium/consul -server -bootstrap
 ```
-然后用浏览器地址栏输入“192.168.xx.121:8500”验证安装结果。
+然后用浏览器地址栏输入“192.168.xx.121:8500”验证安装结果.
+
+2. 编辑/etc/default/docker文件，在文件末尾添加以下内容：
+```
+DOCKER_OPTS="DOCKER_OPTS --cluster-store=consul://192.168.xx.121:8500 --cluster-advertise=eth0:2376"
+```
+然后重启服务：`$ sudo service docker restart`.
 
 
 docker compose 笔记
