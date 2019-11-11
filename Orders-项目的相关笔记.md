@@ -161,6 +161,11 @@ DOCKER_OPTS="DOCKER_OPTS --cluster-store=consul://192.168.xx.121:8500 --cluster-
 ```
 然后重启服务：`$ sudo service docker restart`.
 
+3. 创建 overlay 网络
+```
+docker network create -d overlay my-overlay
+```
+执行失败无法继续下去.
 
 docker compose 笔记
 ===
