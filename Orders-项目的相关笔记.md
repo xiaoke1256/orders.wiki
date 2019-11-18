@@ -145,6 +145,11 @@ docker node rm g36lvv23ypjd8v7ovlst2n3yt
 #管理节点，解散集群
 docker swarm leave --force
 ```
+启动docker-compose时不要忘记加 --compatibility 参数：
+```
+docker-compose --compatibility up -d
+```
+
 最终发现：只能在一个节点上创建网络，另一个节点无法发现此网络。
 
 ## libnetwork的Overlay网络方案
