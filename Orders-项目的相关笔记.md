@@ -150,7 +150,7 @@ docker swarm leave --force
 docker-compose --compatibility up -d
 ```
 
-最终发现：只能在一个节点上创建网络，另一个节点无法发现此网络。
+~~最终发现：只能在一个节点上创建网络，另一个节点无法发现此网络。~~
 
 ## libnetwork的Overlay网络方案
 
