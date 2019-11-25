@@ -151,6 +151,7 @@ docker-compose --compatibility up -d
 ```
 
 ~~最终发现：只能在一个节点上创建网络，另一个节点无法发现此网络。~~
+
 最终发现还是没有以集群方式启动。
 
 参考：[https://www.jianshu.com/p/dcbfeff90f5a?mType=Group](https://www.jianshu.com/p/dcbfeff90f5a?mType=Group)
