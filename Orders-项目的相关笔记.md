@@ -152,6 +152,7 @@ docker-compose --compatibility up -d
 
 ~~最终发现：只能在一个节点上创建网络，另一个节点无法发现此网络。~~
 最终发现还是没有以集群方式启动。
+
 参考：[https://www.jianshu.com/p/dcbfeff90f5a?mType=Group](https://www.jianshu.com/p/dcbfeff90f5a?mType=Group)
 
 ## libnetwork的Overlay网络方案
@@ -173,6 +174,7 @@ DOCKER_OPTS="DOCKER_OPTS --cluster-store=consul://192.168.xx.121:8500 --cluster-
 docker network create -d overlay my-overlay
 ```
 执行失败无法继续下去.
+
 参考：[https://www.jianshu.com/p/0021a41793e3](https://www.jianshu.com/p/0021a41793e3)
 
 docker compose 笔记
