@@ -176,7 +176,7 @@ docker network create -d overlay my-overlay
 ```
 执行失败无法继续下去.
 
-参考：[https://www.jianshu.com/p/0021a41793e3](https://www.jianshu.com/p/0021a41793e3)
+参考：[https://my.oschina.net/xiaominmin/blog/1598817](https://my.oschina.net/xiaominmin/blog/1598817)
 
 docker compose 笔记
 ===
