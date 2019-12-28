@@ -162,6 +162,11 @@ docker-compose --compatibility up -d
 ```
 docker run -d -p 8500:8500 --restart=always -h consul --name consul progrium/consul -server -bootstrap
 ```
+如果不通过docker来启动，则启动命令如下：
+```
+nohup sudo consul agent -server -bootstrap-expect=1 -data-dir /home/tangjun/workspace/data/consul -node=web_1 -bind 192.168.66.121 -client 0.0.0.0  -ui &
+```
+
 然后用浏览器地址栏输入“192.168.xx.121:8500”验证安装结果.
 
 2. 编辑/etc/default/docker文件，在文件末尾添加以下内容：
