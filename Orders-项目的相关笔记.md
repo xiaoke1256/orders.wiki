@@ -158,31 +158,37 @@ docker-compose --compatibility up -d
 
 ## libnetwork的Overlay网络方案
 
-1. 先安装一个consul键值数据库,这里就直接用镜像来启动.
+1. 先安装一个consul键值数据库,这里就直接用镜像来启动.这里为了验证只装一台.
 ```
-docker run -d -p 8500:8500 --restart=always -h consul --name consul progrium/consul -server -bootstrap
+docker run -d --network host -h consul --name=consul --restart=always -e CONSUL_BIND_INTERFACE=ens33 consul:1.5.2
 ```
-如果不通过docker来启动，则启动命令如下：
-```
-nohup sudo consul agent -server -bootstrap-expect=1 -data-dir /home/tangjun/workspace/data/consul -node=web_1 -bind 192.168.66.121 -client 0.0.0.0  -ui &
-```
+注意ens33是网卡名.
 
 然后用浏览器地址栏输入“192.168.xx.121:8500”验证安装结果.
 
-2. 编辑/etc/default/docker文件，在文件末尾添加以下内容：
+2. 编辑/etc/docker/daemon.json文件，在json结构中添加以下内容：
 ```
-DOCKER_OPTS="DOCKER_OPTS --cluster-store=consul://192.168.xx.121:8500 --cluster-advertise=eth0:2376"
+ "cluster-store":"consul://192.168.xx.121:8500",
+ "cluster-advertise":"ens33:2375"
 ```
-然后重启服务：`$ sudo service docker restart`.
+然后重启服务：`$ sudo systemctl daemon-reload && sudo systemctl restart docker`.
+
+两台机器都要如此操作一遍.
 
 3. 创建 overlay 网络
+在其中一台机器上执行.
 ```
-docker network create -d overlay my-overlay
+$ sudo docker network create -d overlay my_overlay
 ```
-执行失败无法继续下去.
 
-参考：[https://my.oschina.net/xiaominmin/blog/1598817](https://my.oschina.net/xiaominmin/blog/1598817)<br>
-[https://www.cnblogs.com/hellxz/p/11402166.html](https://www.cnblogs.com/hellxz/p/11402166.html)
+4. 检查是否创建成功
+在任意一台机器上执行.
+```
+$ sudo docker network list
+```
+发现名为my_overlay的网络已经创建.
+
+参考：[https://www.cnblogs.com/hellxz/p/11402166.html](https://www.cnblogs.com/hellxz/p/11402166.html)
 
 docker compose 笔记
 ===
