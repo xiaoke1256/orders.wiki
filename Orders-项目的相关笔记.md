@@ -207,3 +207,8 @@ sudo docker-compose version #验证安装情况
 ```
 sudo docker-compose up -d
 ```
+
+3. 停止docker compose
+```
+sudo docker-compose down
+```
