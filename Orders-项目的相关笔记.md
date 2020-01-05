@@ -203,3 +203,7 @@ sudo docker-compose version #验证安装情况
 ```
 
 2. 运行docker compose
+首先编辑好docker-compose.yml文件.然后再docker-compose.yml文件所在目录执行一下命令:
+```
+sudo docker-compose up -d
+```
