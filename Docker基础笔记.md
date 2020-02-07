@@ -1,4 +1,4 @@
-## [Home](Home) >> [Docker相关笔记](Home) >> Docker笔记
+## [Home](Home) >> [Docker相关笔记](Home) >> Docker基础笔记
 
 1. 安装完毕后，修改docker配置：
 
