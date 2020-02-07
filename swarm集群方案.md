@@ -1,4 +1,4 @@
-### [Home](Home) >> [Docker相关笔记](Home) >> swarm集群方案
+### [Home](Home) >> [Docker相关笔记](Home) >> [docker 网络方案笔记](docker网络方案笔记) >> swarm集群方案
 
 首先需要关闭IPv6，开启IPv4 Forward。
 
