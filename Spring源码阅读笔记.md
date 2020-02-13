@@ -1,0 +1,2 @@
+AbstractAutowireCapableBeanFactory.applyBeanPostProcessorsAfterInitialization()
+InfrastructureAdvisorAutoProxyCreator.postProcessAfterInitialization()
