@@ -1,6 +1,6 @@
 ## 3.1 Spring是如何处理事务的
 
-    即@Transactional注解是如何起作用的.我们先创建一个类TestService,加上@Service和@Transactional注解,随便写一个保存数据的方法.
+&nbsp&nbsp即@Transactional注解是如何起作用的.我们先创建一个类TestService,加上@Service和@Transactional注解,随便写一个保存数据的方法.
 
 ### 3.1.1 注册BeanDefinition的阶段
 
