@@ -15,7 +15,7 @@ $ vagrant box add [镜像名] [镜像文件路径]
 ```
 $ vagrant up
 ```
-登录
+远程登录（需另开一个命令窗口）：
 ```
 $ vagrant ssh
 ```
