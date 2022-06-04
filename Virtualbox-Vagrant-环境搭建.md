@@ -15,3 +15,7 @@ $ vagrant box add [镜像名] [镜像文件路径]
 ```
 $ vagrant up
 ```
+登录
+```
+$ vagrant ssh
+```
