@@ -10,3 +10,7 @@ $ vagrant box list
 ```
 $ vagrant box add [镜像名] [镜像文件路径]
 ```
+启动镜像：
+```
+$ vagrant up
+```
