@@ -11,3 +11,7 @@ $ sudo yum search ifconfig
 ```
 $ sudo yum search all ifconfig
 ```
+然后
+```
+$ sudo yum install net-tools
+```
