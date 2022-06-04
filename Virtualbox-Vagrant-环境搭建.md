@@ -1,7 +1,6 @@
 ## Virtualbox+Vagrant 环境搭建
 
-&nbsp;&nbsp;&nbsp;&nbsp;
-常用命令：
+### 常用命令：
 
 查看现有镜像：
 ```
@@ -19,3 +18,7 @@ $ vagrant up
 ```
 $ vagrant ssh
 ```
+
+### 网络设置
+&nbsp;&nbsp;&nbsp;&nbsp;
+将网卡改成桥接模式。
