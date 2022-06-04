@@ -3,3 +3,11 @@
 ```
 $ sudo yum install ifconfig
 ```
+还是没找到？
+```
+$ sudo yum search ifconfig
+```
+或
+```
+$ sudo yum search all ifconfig
+```
