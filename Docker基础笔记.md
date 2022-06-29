@@ -9,12 +9,23 @@
   "insecure-registries": ["repo.orders.com:5000"]
 }
 ```
-2. docker仓库，开始即启动的命令：
+2. 修改docker.service文件
+```
+# sudo vim /usr/lib/systemd/system/docker.service
+```
+然后在文件中找到"ExecStart"那一行，在行末加上`-H tcp://0.0.0.0:2375`。
+
+然后重启docker daemon和docker ,如下命令：
+```
+sudo systemctl daemon-reload && sudo systemctl restart docker
+```
+
+3. docker仓库，开始即启动的命令：
 ```
 sudo docker run -d -v /registry:/var/lib/registry -p 5000:5000 --restart=always /
  --name registry registry:2
 ```
-3. 从Dockerfile文件构建镜像:
+4. 从Dockerfile文件构建镜像:
 ```
 sudo docker build -t repo.orders.com:5000/orders/base_web:1.0.0 / 
   -t repo.orders.com:5000/orders/base_web:latest . 
@@ -25,12 +36,12 @@ sudo docker build -t repo.orders.com:5000/orders/product:1.1.2 /
 sudo docker build -t repo.orders.com:5000/3rdpay/3rdpay:1.1.3 /
   -t repo.orders.com:5000/3rdpay/3rdpay:latest . 
 ```
-4. 将镜像上传至docker库中:
+5. 将镜像上传至docker库中:
 ```
 sudo docker push repo.orders.com:5000/orders/base_web:latest
 ```
 
-5. 以Docker容器方式运行一个war包：
+6. 以Docker容器方式运行一个war包：
 ```
 sudo docker run --env EXT_JAVA_OPTS="-Dserver.port=8084" /
  -d -p 8084:8080 /
