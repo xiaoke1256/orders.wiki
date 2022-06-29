@@ -13,11 +13,9 @@
 ```
 # sudo vim /usr/lib/systemd/system/docker.service
 ```
-然后在文件中找到"ExecStart"那一行，在行末加上`-H tcp://0.0.0.0:2375`。
-
-然后重启docker daemon和docker ,如下命令：
+然后在文件中找到"ExecStart"那一行，在行末加上`-H tcp://0.0.0.0:2375`。然后重启docker daemon和docker ,如下命令：
 ```
-sudo systemctl daemon-reload && sudo systemctl restart docker
+# sudo systemctl daemon-reload && sudo systemctl restart docker
 ```
 
 3. docker仓库，开始即启动的命令：
