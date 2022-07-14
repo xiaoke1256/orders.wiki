@@ -13,3 +13,14 @@ $ echo "net.bridge.bridge-nf-call-ip6tables=1" >> /etc/sysctl.conf
  
 $ sysctl -p /etc/sysctl.conf
 ```
+
+2. Master 节点NotReady 的问题
+刚刚执行完`kubeadm init`命令时发现此问题。查日志发现如下提示：
+```
+Unable to update cni config: No networks found in /etc/cni/net.d
+```
+解决方法：vim /var/lib/kubelet/kubeadm-flags.env
+
+删除其中的 --network-plugin=cni
+
+`systemctl restart kubelet`命令重启kubelet。
