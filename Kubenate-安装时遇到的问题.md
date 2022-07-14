@@ -1,6 +1,7 @@
 
-1. sudo kubeadm init 命令时
+1. sudo kubeadm init 命令时发现 /proc/sys/net/bridge/bridge-nf-call-iptables contents are not set to 1
 
+具体提示信息如下：
 ```
 [ERROR FileContent--proc-sys-net-bridge-bridge-nf-call-iptables]: /proc/sys/net/bridge/bridge-nf-call-iptables contents are not set to 1 
 ```
