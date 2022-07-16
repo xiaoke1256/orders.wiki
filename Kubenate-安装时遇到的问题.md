@@ -1,3 +1,8 @@
+0.初始化命令：
+```
+sudo kubeadm init --apiserver-advertise-address=192.168.1.7 --image-repository=registry.aliyuncs.com/google_containers --kubernetes-version=v1.16.4 --pod-network-cidr=10.244.0.0/16 --service-cidr=10.96.0.0/12 --ignore-preflight-errors=Swap
+```
+（注意:apiserver-advertise-address 要根据需求改的）
 
 1. sudo kubeadm init 命令时发现 /proc/sys/net/bridge/bridge-nf-call-iptables contents are not set to 1
 
