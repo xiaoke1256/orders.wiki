@@ -36,6 +36,7 @@ kubeadm token create --print-join-command
 ```
 
 4.  swap 永久关闭
+
 查看是否关闭：
 ```
 free -h
