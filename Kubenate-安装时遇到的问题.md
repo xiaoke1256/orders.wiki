@@ -34,3 +34,10 @@ Unable to update cni config: No networks found in /etc/cni/net.d
 ```
 kubeadm token create --print-join-command
 ```
+
+4.  swap 永久关闭
+查看是否关闭：
+```
+free -h
+```
+然后输入 `vi /etc/fstab` 将swap那行注释掉。
