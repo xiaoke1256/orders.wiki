@@ -44,3 +44,10 @@ kubeadm token create --print-join-command
 free -h
 ```
 然后输入 `vi /etc/fstab` 将swap那行注释掉。
+
+5. /proc/sys/net/ipv4/ip_forward 无权写入
+
+用如下命令解决：
+```
+echo 1 | sudo tee /proc/sys/net/ipv4/ip_forward
+```
