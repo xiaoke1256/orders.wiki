@@ -4,6 +4,8 @@
 ### 1.2.1 [swarm集群方案](swarm集群方案)
 ### 1.2.2 [libnetwork的Overlay网络方案](libnetwork的Overlay网络方案)
 ## 1.3 [docker compose 笔记](dockerCompose笔记)
+## 1.4 Kubenate 笔记
+### 1.4.1 [Kubenate 安装配置](Kubenate-安装时遇到的问题)
 
 # 2.[Vue笔记](Vue笔记)
 # 3.[Spring源码阅读笔记](Spring源码阅读笔记)
