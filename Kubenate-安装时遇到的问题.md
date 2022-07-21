@@ -47,7 +47,7 @@ free -h
 
 5. /proc/sys/net/ipv4/ip_forward 无权写入
 
-用如下命令解决：
+修改 /etc/sysctl.conf 文件，加入以下一行：
 ```
-echo 1 | sudo tee /proc/sys/net/ipv4/ip_forward
+net.ipv4.ip_forward=1
 ```
