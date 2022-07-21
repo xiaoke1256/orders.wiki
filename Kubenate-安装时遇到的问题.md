@@ -1,3 +1,5 @@
+## [Home](Home) >> [Kubenate 笔记](Home) >> Kubenate-安装配置
+
 具体安装过程请参考： [这里](https://blog.csdn.net/weixin_37518151/article/details/123104835)
 
 0.初始化命令：
