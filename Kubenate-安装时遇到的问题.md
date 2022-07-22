@@ -2,6 +2,8 @@
 
 具体安装过程请参考： [这里](https://blog.csdn.net/weixin_37518151/article/details/123104835)
 
+ip变掉后重置请看 [这里](https://blog.csdn.net/shuxinghe/article/details/115370189)
+
 0.初始化命令：
 ```
 sudo kubeadm init --apiserver-advertise-address=192.168.1.7 --image-repository=registry.aliyuncs.com/google_containers --kubernetes-version=v1.16.4 --pod-network-cidr=10.244.0.0/16 --service-cidr=10.96.0.0/12 --ignore-preflight-errors=Swap
