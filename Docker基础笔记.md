@@ -23,6 +23,9 @@
 sudo docker run -d -v /registry:/var/lib/registry -p 5000:5000 --restart=always /
  --name registry registry:2
 ```
+
+如果仓库需要配置密码请看[这里](https://blog.51cto.com/chaim/4581997#1_3)。
+
 4. 从Dockerfile文件构建镜像:
 ```
 sudo docker build -t repo.orders.com:5000/orders/base_web:1.0.0 / 
