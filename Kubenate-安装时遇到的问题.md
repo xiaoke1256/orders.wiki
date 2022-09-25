@@ -55,3 +55,7 @@ free -h
 ```
 net.ipv4.ip_forward=1
 ```
+
+
+
+https://raw.githubusercontent.com/coreos/flannel/v0.9.1/Documentation/kube-flannel.yml
