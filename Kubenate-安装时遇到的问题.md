@@ -56,6 +56,8 @@ free -h
 net.ipv4.ip_forward=1
 ```
 
+6. LoadBalancer service 不生效
 
+部署 LoadBalancer 有时会出现 External-IP 一直处于 pending , 指定 External-IP 后任然没法从外网访问. 原因是自建的 Kubernetes 集群（minikube、kubeadm等）,没有集成 LoadBalancer.
 
-https://raw.githubusercontent.com/coreos/flannel/v0.9.1/Documentation/kube-flannel.yml
+[此处](https://makeoptim.com/service-mesh/kubeadm-kubernetes-istio-setup#metallb) 用 metallb 解决此问题.
