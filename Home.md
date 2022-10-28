@@ -7,5 +7,6 @@
 ## 1.4 Kubenate 笔记
 ### 1.4.1 [Kubenate 安装配置](Kubenate-安装时遇到的问题)
 ### 1.4.2 [Kubenate 多master方案](Kubenate-多master方案)
+### 1.4.3 [Kubenate 多master方案](Kubenate-多master方案)
 # 2.[Vue笔记](Vue笔记)
 # 3.[Spring源码阅读笔记](Spring源码阅读笔记)
