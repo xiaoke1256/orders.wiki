@@ -1,5 +1,9 @@
 ## [Home](Home) >> [Docker相关笔记](Home) >> Docker基础笔记
 
+0. 安装指定版本：
+
+  请参考[这里](https://blog.csdn.net/weixin_53279266/article/details/128376653）。
+
 1. 安装完毕后，修改docker配置：
 
 在/etc/docker/目录下创建文件daemon.json，内容如下：
