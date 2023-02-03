@@ -2,7 +2,7 @@
 
 0. 安装指定版本：
 
-  请参考[这里](https://blog.csdn.net/weixin_53279266/article/details/128376653）。
+  请参考[这里](https://blog.csdn.net/weixin_53279266/article/details/128376653)。
 
 1. 安装完毕后，修改docker配置：
 
