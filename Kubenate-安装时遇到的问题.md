@@ -36,6 +36,8 @@ Unable to update cni config: No networks found in /etc/cni/net.d
 
 `systemctl restart kubelet`命令重启kubelet。
 
+以上仅治标，治本须要安装 flannel .
+
 3. 如果忘记工作节点加入集群的命令，可用如下命令获取
 ```
 kubeadm token create --print-join-command
