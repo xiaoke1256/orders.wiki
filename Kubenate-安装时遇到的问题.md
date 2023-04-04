@@ -57,6 +57,14 @@ Unable to update cni config: No networks found in /etc/cni/net.d
 
 `systemctl restart kubelet`命令重启kubelet。
 
+如果在work节点，用`journalctl -u kubelet | tail -n 300`命令，发现了如下提示：
+```
+failed to find plugin “flannel” in path [/opt/cni/bin]
+```
+则需要安装 cni 插件。具体查看[这里](https://blog.csdn.net/qq_29385297/article/details/127682552)
+
+[下载cni插件](https://github.com/containernetworking/plugins/releases/tag/v0.8.6)并解压缩后复制 flannel 目录到 /opt/cni/bin/。
+
 3. 如果忘记工作节点加入集群的命令，可用如下命令获取
 ```
 kubeadm token create --print-join-command
