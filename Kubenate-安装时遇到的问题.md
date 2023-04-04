@@ -65,6 +65,12 @@ failed to find plugin “flannel” in path [/opt/cni/bin]
 
 [下载cni插件](https://github.com/containernetworking/plugins/releases/tag/v0.8.6)并解压缩后复制 flannel 目录到 /opt/cni/bin/。
 
+如果用`journalctl -u kubelet | tail -n 300`命令，发现了如下提示：
+```
+unknown container “/system.slice/docker.service“
+```
+请看[这里](https://blog.csdn.net/qq_26545503/article/details/124635672)。
+
 3. 如果忘记工作节点加入集群的命令，可用如下命令获取
 ```
 kubeadm token create --print-join-command
