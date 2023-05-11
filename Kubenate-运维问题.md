@@ -1,6 +1,6 @@
 进入容器命令：
 
- kubectl exec -it nginx-56b8c64cb4-t97vb -- /bin/sh
+ kubectl exec -it nginx-56b8c64cb4-t97vb -- /bin/sh  （试着用 /bin/bash 代替）
 
 或
 
