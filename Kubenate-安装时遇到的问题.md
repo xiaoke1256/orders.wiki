@@ -71,6 +71,16 @@ unknown container “/system.slice/docker.service“
 ```
 请看[这里](https://blog.csdn.net/qq_26545503/article/details/124635672)。
 
+如果用`journalctl -u kubelet | tail -n 300`命令，发现了如下提示：
+```
+failed to find plugin \"portmap\" in path [/opt/cni/bin]
+```
+那就是因为相关组件未安装。执行以下语句安装组件：
+```
+yum clean all
+yum install kubernetes-cni -y
+```
+
 3. 如果忘记工作节点加入集群的命令，可用如下命令获取
 ```
 kubeadm token create --print-join-command
