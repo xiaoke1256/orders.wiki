@@ -100,6 +100,7 @@ free -h
 ```
 net.ipv4.ip_forward=1
 ```
+然后执行`/sbin/sysctl -p `刷新。
 
 6. LoadBalancer service 不生效
 
