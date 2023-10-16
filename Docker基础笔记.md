@@ -110,3 +110,8 @@ sudo docker run --env EXT_JAVA_OPTS="-Dspring.profiles.active=peer2" /
  --restart=always repo.orders.com:5000/orders/discovery
 
 ```
+
+7. 查看registry上有哪些版本：
+```
+http://10.64.15.17:180/v2/gientech/giengraph-search/tags/list
+```
