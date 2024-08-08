@@ -32,3 +32,8 @@ mv CentOS-Base.repo CentOS-Base.repo.bak
 ```
 mv ~/Centos-7.repo /etc/yum.repos.d/CentOS-Base.repo
 ```
+替换完成后，清除缓存并生成新的缓存：
+```
+sudo yum clean all
+sudo yum makecache
+```
