@@ -19,6 +19,10 @@ yum -y install docker-ce-20.10.17-3.el7
 ```
 yum list installed | grep docker
 ```
+docker 开机即启动
+```
+systemctl enable docker
+```
 docker操作指令
 ```
 systemctl start docker
