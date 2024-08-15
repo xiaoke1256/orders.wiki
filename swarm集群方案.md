@@ -21,6 +21,10 @@ docker swarm join-token worker
 ```
 docker network create -d overlay --attachable my-overlay
 ```
+如创建网络时指定ip地址范围如下执行：
+```
+docker network create --subnet=192.168.1.0/24 -d overlay --attachable my-overlay
+```
 
 5. 查询所有网络
 ```
