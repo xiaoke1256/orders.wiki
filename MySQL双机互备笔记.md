@@ -1,4 +1,16 @@
 ## 1. 创建网络
+创建网络主节点：
+```
+docker swarm init --advertise-addr 192.168.xx.121
+```
+加入主节点：
+```
+docker swarm join --token SWMKM..... 192.168.xx.121:2377
+```
+主节点上创建网络：
+```
+docker network create --subnet=192.168.1.0/24 -d overlay --attachable my-overlay
+```
 
 ## 2. 启动Mysql
 
@@ -56,4 +68,23 @@ docker run --restart=unless-stopped -d  --network my-overlay --ip 192.168.1.12 -
 
 ## 3. 设置Master
 
+登录MySQL主库，执行以下命令：
+```
+CREATE USER 'slaveUser'@'192.168.1.12' IDENTIFIED BY 'xiaoke_1256';
+GRANT REPLICATION SLAVE ON *.* TO 'slaveUser'@'192.168.1.12';
+FLUSH PRIVILEGES;
+
+ALTER USER 'slaveUser'@'192.168.1.12' IDENTIFIED WITH mysql_native_password by 'xiaoke_1256';
+```
+
+执行`SHOW MASTER STATUS`命令，记录下“File”和“Position”两个字段。
+
 ## 4. 设置Slave
+
+登录从库，执行以下命令：
+```
+CHANGE MASTER TO MASTER_HOST='192.168.1.11', MASTER_PORT=3306,
+    MASTER_USER='slaveUser', MASTER_PASSWORD='xiaoke_1256',
+    MASTER_LOG_FILE='mysql-bin.000003', MASTER_LOG_POS=1998;
+```
+其中“192.168.1.11”是主库的ip；MASTER_LOG_FILE 和 MASTER_LOG_POS 两个字段都是从主库的`SHOW MASTER STATUS`命令中获得。
