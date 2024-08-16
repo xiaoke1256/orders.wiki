@@ -91,3 +91,7 @@ CHANGE MASTER TO MASTER_HOST='192.168.1.11', MASTER_PORT=3306,
 然后执行`start slave;`命令，启动复制。
 
 执行`show slave status`命令查看从库的状态。其中“SLAVE_IO_RUNING”和“SLAVE_SQL_RUNNING”两个字段应该为“Yes”。如果不是需查看日志。
+
+## 5. 主从互换
+
+交换主库和从库，重复 3 ~ 4的步骤。
