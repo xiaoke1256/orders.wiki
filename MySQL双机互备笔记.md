@@ -88,3 +88,6 @@ CHANGE MASTER TO MASTER_HOST='192.168.1.11', MASTER_PORT=3306,
     MASTER_LOG_FILE='mysql-bin.000003', MASTER_LOG_POS=1998;
 ```
 其中“192.168.1.11”是主库的ip；MASTER_LOG_FILE 和 MASTER_LOG_POS 两个字段都是从主库的`SHOW MASTER STATUS`命令中获得。
+然后执行`start slave;`命令，启动复制。
+
+执行`show slave status`命令查看从库的状态。其中“SLAVE_IO_RUNING”和“SLAVE_SQL_RUNNING”两个字段应该为“Yes”。如果不是需查看日志。
