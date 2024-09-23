@@ -11,7 +11,7 @@ hadoop管理页面： http://192.168.249.107:8088/cluster；http://192.168.249.1
 
 集群上运行程序时遇到了以下问题：
 
-1. 如果上传hdfs文件时没有权限，需要在 hdfs-site.xml 配置文件中加上 “dfs.permissions.enabled”属性，值设为“false”。
+1. 如果上传hdfs文件时没有权限，需要在 hdfs-site.xml 配置文件中加上 “dfs.permissions.enabled”属性，值设为“false”。具体看[这里](https://blog.csdn.net/m0_48830183/article/details/126303297)
 
 2. 如果报类型转换异常，如下图所示：
 ```
