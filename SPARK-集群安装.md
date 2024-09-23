@@ -9,6 +9,8 @@ hadoop 安装请看[这里](https://blog.csdn.net/weixin_64998435/article/detail
 
 hadoop管理页面： http://192.168.249.107:8088/cluster；http://192.168.249.107:8042/node
 
+集群上运行程序时遇到了以下问题：
+
 1. 如果上传hdfs文件时没有权限，需要在 hdfs-site.xml 配置文件中加上 “dfs.permissions.enabled”属性，值设为“false”。
 
 2. 如果报类型转换异常，如下图所示：
