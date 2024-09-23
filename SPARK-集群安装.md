@@ -9,9 +9,9 @@ hadoop 安装请看[这里](https://blog.csdn.net/weixin_64998435/article/detail
 
 hadoop管理页面： http://192.168.249.107:8088/cluster；http://192.168.249.107:8042/node
 
-如果上传hdfs文件时没有权限，需要在 hdfs-site.xml 配置文件中加上 “dfs.permissions.enabled”属性，值设为“false”。
+1. 如果上传hdfs文件时没有权限，需要在 hdfs-site.xml 配置文件中加上 “dfs.permissions.enabled”属性，值设为“false”。
 
-如果报类型转换异常，如下图所示：
+2. 如果报类型转换异常，如下图所示：
 ```
 java.lang.ClassCastException: cannot assign instance of java.lang.invoke.SerializedLambda to field org.apache.spark.rdd.MapPartitionsRDD.f of type scala.Function3 in instance of org.apache.spark.rdd.MapPartitionsRDD
 ```
@@ -24,3 +24,4 @@ val conf = new SparkConf()
       .setJars(List("D:\\maven-repository\\com\\xiaoke_1256\\orders\\bigData-spark\\1.0.0\\bigData-spark-1.0.0.jar"))
 
 ```
+3. SparkConf中的 “spark.driver.host” 字段是应用服务器地址。 
