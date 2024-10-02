@@ -8,3 +8,9 @@ KEEPALIVED_OPTIONS="-D -S 6"
 ```
 local6.*                            /var/log/keepalived.log
 ```
+重启 rsyslog 和 keepalived
+```
+# systemctl restart keepalived
+# systemctl restart rsyslog
+```
+然后就可以在 /var/log/keepalived.log 文件中查看日志了。
