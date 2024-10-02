@@ -14,3 +14,7 @@ local6.*                            /var/log/keepalived.log
 # systemctl restart rsyslog
 ```
 然后就可以在 /var/log/keepalived.log 文件中查看日志了。
+
+2. 脚本无权限执行
+
+可以参考[这里](https://zhuanlan.zhihu.com/p/650304556)。
