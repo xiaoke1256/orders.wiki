@@ -18,3 +18,9 @@ local6.*                            /var/log/keepalived.log
 2. 脚本无权限执行
 
 可以参考[这里](https://zhuanlan.zhihu.com/p/650304556)。
+
+或者把脚本直接写入配置文件，如：
+```
+script "</dev/tcp/192.168.249.101/3306"
+```
+表示用tcp/ip协议检测192.168.249.101机器上的3306端口。
