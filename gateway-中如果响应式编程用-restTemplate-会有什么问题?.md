@@ -1,0 +1,1 @@
+如果 restTemplate 将连接占满，整个gateway将拒绝响应。此时 nacos 上该节点并没有下线，也并没有显示不健康。但是访问gateway的健康检查节点时将会超时。
