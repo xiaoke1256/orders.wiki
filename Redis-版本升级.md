@@ -2,7 +2,7 @@
 
 现删除redis。
 ```
- yum remove redis
+ sudo yum remove redis
 ```
 ```
 sudo yum install epel-release
