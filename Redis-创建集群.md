@@ -25,6 +25,8 @@ redis-cli --cluster create --cluster-replicas 1 192.168.249.136:6379 192.168.249
 
 ### 1. 主备模式
 
+先把主从模式的redis实例安装好，再安装sentinel 集群.
+
 要启动sentinel 需执行以下命令：
 ```
 setenforce 0
