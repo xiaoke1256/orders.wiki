@@ -29,3 +29,4 @@ redis-cli --cluster create --cluster-replicas 1 192.168.249.136:6379 192.168.249
 ```
 setenforce 0
 ```
+或者编辑 /etc/selinux/config 文件，将 `SELINUX=enforcing` 改成 `SELINUX=disabled`.
