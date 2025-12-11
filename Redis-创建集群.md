@@ -30,3 +30,11 @@ redis-cli --cluster create --cluster-replicas 1 192.168.249.136:6379 192.168.249
 setenforce 0
 ```
 或者编辑 /etc/selinux/config 文件，将 `SELINUX=enforcing` 改成 `SELINUX=disabled`.
+
+sentinel.conf 配置文件：
+```
+daemonize yes
+protected-mode no
+sentinel monitor mymaster 192.168.249.136 6379 2
+```
+如果发现配置文件中有myid配置请删除改行。
