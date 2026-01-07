@@ -110,3 +110,13 @@ net.ipv4.ip_forward=1
 
 7. Pod 一直处于状态ContainerCreating状态
 
+`kubectl describe pod <pod-name>` 命令发现以下日志：`failed to load flannel 'subnet.env' file: open /run/flannel/subnet.env: no s....`
+
+需要在对应的work节点创建`/run/flannel/subnet.env`文件，内容如下：
+```
+FLANNEL_NETWORK=10.244.0.0/16
+FLANNEL_SUBNET=10.244.1.1/24
+FLANNEL_MTU=1450
+FLANNEL_IPMASQ=true
+```
+
